@@ -1,14 +1,86 @@
 [
     {
         "id": 5,
-        "case_number": "LW  26003402",
-        "type": "Incident",
+        "case_number": "AR  260034031",
+        "type": "Arrest",
         "charge": "Event Type Filter:\n\n- ALL -\nArrests\nIncidents",
         "raw_datetime": "",
         "raw_address": "Address Restricted",
         "clean_address": "",
         "details": "Export To Excel",
         "officer": "",
+        "badge_color": "red"
+    },
+    {
+        "id": 13,
+        "case_number": "LW  26003403",
+        "type": "Incident",
+        "charge": "CARRYING CONCEALED WEAPONS",
+        "raw_datetime": "11/29/2026 01:00",
+        "raw_address": "17200-BLK Madison Ave/larchmont Ave, Lakewood, OH",
+        "clean_address": "17200 Madison Ave/larchmont Ave, Lakewood, OH",
+        "details": "Carrying Concealed Weapons (C), at 17200-BLK Madison Ave/larchmont Ave, Lakewood, OH,  on 01:00, 11/29/2026. Reported: 01:00, 11/29/2026.",
+        "officer": "Hokin, N A",
+        "badge_color": "blue"
+    },
+    {
+        "id": 14,
+        "case_number": "LW  26003404",
+        "type": "Incident",
+        "charge": "AGGRAVATED ROBBERY",
+        "raw_datetime": "11/29/2026 02:28",
+        "raw_address": "13300-BLK Detroit Ave, Lakewood, OH",
+        "clean_address": "13300 Detroit Ave, Lakewood, OH",
+        "details": "[Restricted] VICTIM of Aggravated Robbery (C), at 13300-BLK Detroit Ave, Lakewood, OH,  on 02:28, 11/29/2026. Reported: 02:28, 11/29/2026.",
+        "officer": "Abt, C V",
+        "badge_color": "blue"
+    },
+    {
+        "id": 15,
+        "case_number": "LW  26003405",
+        "type": "Incident",
+        "charge": "SUSPICION",
+        "raw_datetime": "11/29/2026 05:00",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Missing Name]  VICTIM of Suspicion (C), at [Address],   between 05:00, 11/29/2026 and 06:30, 11/29/2026. Reported: 06:46, 11/29/2026.",
+        "officer": "Tarr, C L",
+        "badge_color": "blue"
+    },
+    {
+        "id": 16,
+        "case_number": "LW  26003406",
+        "type": "Incident",
+        "charge": "ANIMAL BITES ; REPORTS AND QUARANTINE",
+        "raw_datetime": "11/29/2026 09:14",
+        "raw_address": "12400-BLK Clifton Blvd/cove Ave, Lakewood, OH",
+        "clean_address": "12400 Clifton Blvd/cove Ave, Lakewood, OH",
+        "details": "[Restricted] VICTIM of Animal Bites ; Reports And Quarantine (C), at 12400-BLK Clifton Blvd/cove Ave, Lakewood, OH,  between 09:14, 11/29/2026 and 09:15, 11/29/2026. Reported: 09:15, 11/29/2026.",
+        "officer": "Hutchinson, B L",
+        "badge_color": "blue"
+    },
+    {
+        "id": 17,
+        "case_number": "LW  26003407",
+        "type": "Incident",
+        "charge": "POSSESSION OF DRUGS",
+        "raw_datetime": "11/29/2026 10:15",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Restricted] VICTIM of Possession Of Drugs (C), at [Address],   between 10:15, 11/29/2026 and 10:16, 11/29/2026. Reported: 10:16, 11/29/2026.",
+        "officer": "Raulerson, K E",
+        "badge_color": "blue"
+    },
+    {
+        "id": 18,
+        "case_number": "LW  26003408",
+        "type": "Incident",
+        "charge": "ASSIST OTHER AGENCY",
+        "raw_datetime": "11/29/2026 15:58",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Missing Name]  VICTIM of Assist Other Agency (C), at [Address],   between 15:58, 11/29/2026 and 15:59, 11/29/2026. Reported: 15:59, 11/29/2026.",
+        "officer": "Raulerson, K E",
         "badge_color": "blue"
     }
 ]
