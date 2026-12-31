@@ -1,7 +1,7 @@
 [
     {
         "id": 5,
-        "case_number": "AR   1",
+        "case_number": "AR  260037121",
         "type": "Arrest",
         "charge": "Event Type Filter:\n\n- ALL -\nArrests\nIncidents",
         "raw_datetime": "",
@@ -12,63 +12,75 @@
         "badge_color": "red"
     },
     {
-        "id": 14,
-        "case_number": "AR  260036981",
+        "id": 10,
+        "case_number": "AR  260037141",
         "type": "Arrest",
-        "charge": "1) Carrying Concealed Weapons (F) and 2) Improperly Handling Firearms In A Motor Vehicle (F),",
+        "charge": "1) Theft (M) and 2) Possessing Criminal Tools (M),",
         "raw_datetime": "",
         "raw_address": "Address Restricted",
         "clean_address": "",
-        "details": "Willis, Rayshawn  (B /M/19) Arrest on chrg of 1) Carrying Concealed Weapons (F) and 2) Improperly Handling Firearms In A Motor Vehicle (F), [Missing Address],   on 12/29/2026 05:00.",
-        "officer": "Vega, M M",
+        "details": "Smith, Larry T (B /M/66) Arrest on chrg of 1) Theft (M) and 2) Possessing Criminal Tools (M), at Maddison & Halstead,  on 12/30/2026 16:25.",
+        "officer": "Rafter, C N",
         "badge_color": "red"
+    },
+    {
+        "id": 11,
+        "case_number": "LW  26003709",
+        "type": "Incident",
+        "charge": "PROPERTY IMPOUND",
+        "raw_datetime": "12/30/2026 02:06",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Missing Name]  VICTIM of Property Impound (C), at [Address],   between 02:06, 12/30/2026 and 02:07, 12/30/2026. Reported: 02:07, 12/30/2026.",
+        "officer": "Markovic, N A",
+        "badge_color": "blue"
+    },
+    {
+        "id": 12,
+        "case_number": "LW  26003710",
+        "type": "Incident",
+        "charge": "MVA HIT SKIP",
+        "raw_datetime": "12/30/2026 09:14",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Missing Name]  VICTIM of Mva Hit Skip (C), at [Address],   on 09:14, 12/30/2026. Reported: 09:14, 12/30/2026.",
+        "officer": "Thibodeaux, N J",
+        "badge_color": "blue"
+    },
+    {
+        "id": 13,
+        "case_number": "LW  26003713",
+        "type": "Incident",
+        "charge": "MVA SELF REPORTED ACCIDENT",
+        "raw_datetime": "12/30/2026 11:02",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Missing Name]  VICTIM of Mva Self Reported Accident (C), at [Address],   between 11:02, 12/30/2026 and 12:47, 12/30/2026. Reported: 12:47, 12/30/2026.",
+        "officer": "Rovito, G E",
+        "badge_color": "blue"
+    },
+    {
+        "id": 14,
+        "case_number": "LW  26003715",
+        "type": "Incident",
+        "charge": "MVA HIT SKIP",
+        "raw_datetime": "12/30/2026 20:00",
+        "raw_address": "Address Restricted",
+        "clean_address": "",
+        "details": "[Missing Name]  VICTIM of Mva Hit Skip (C), at [Address],   between 20:00, 12/30/2026 and 20:16, 12/30/2026. Reported: 20:16, 12/30/2026.",
+        "officer": "Bly, J J",
+        "badge_color": "blue"
     },
     {
         "id": 15,
-        "case_number": "AR  26003703",
-        "type": "Arrest",
-        "charge": "Carrying Concealed Weapons (F),",
-        "raw_datetime": "",
+        "case_number": "LW  26003716",
+        "type": "Incident",
+        "charge": "MVA HIT SKIP",
+        "raw_datetime": "12/30/2026 20:04",
         "raw_address": "Address Restricted",
         "clean_address": "",
-        "details": "Davis, Maleaka E (B /F/37) Arrest on chrg of Carrying Concealed Weapons (F), [Missing Address],   on 12/29/2026 18:13.",
-        "officer": "Yoe, J A",
-        "badge_color": "red"
-    },
-    {
-        "id": 16,
-        "case_number": "AR  26003704",
-        "type": "Arrest",
-        "charge": "Operating Vehicle Under The Influence Of Alcohol/ Drugs (M),",
-        "raw_datetime": "",
-        "raw_address": "Address Restricted",
-        "clean_address": "",
-        "details": "Brocone, Laura Straub (W /F/40) Arrest on chrg of Operating Vehicle Under The Influence Of Alcohol/ Drugs (M), [Missing Address],   on 12/29/2026 18:38.",
-        "officer": "Maher, D J",
-        "badge_color": "red"
-    },
-    {
-        "id": 17,
-        "case_number": "AR  260037061",
-        "type": "Arrest",
-        "charge": "1) Domestic Violence (F), 2) Obstructing Official Business (M), and 3) Failure To Disclose Personal Information (M),",
-        "raw_datetime": "",
-        "raw_address": "Address Restricted",
-        "clean_address": "",
-        "details": "Sanders, Howard  (B /M/44) Arrest on chrg of 1) Domestic Violence (F), 2) Obstructing Official Business (M), and 3) Failure To Disclose Personal Information (M), [Missing Address],   on 12/29/2026 20:57.",
-        "officer": "Dascani, N W",
-        "badge_color": "red"
-    },
-    {
-        "id": 18,
-        "case_number": "AR  26003707",
-        "type": "Arrest",
-        "charge": "Domestic Violence (M),",
-        "raw_datetime": "",
-        "raw_address": "2100-BLK Lewis Dr, Lakewood, OH",
-        "clean_address": "2100 Lewis Dr, Lakewood, OH",
-        "details": "Blanc, Karolyn S (W /F/56) Arrest on chrg of Domestic Violence (M), at 2100-BLK Lewis Dr, Lakewood, OH,  on 12/29/2026 21:22.",
-        "officer": "Maher, D J",
-        "badge_color": "red"
+        "details": "[Missing Name]  VICTIM of Mva Hit Skip (C), at [Address],   between 20:04, 12/30/2026 and 20:41, 12/30/2026. Reported: 20:41, 12/30/2026.",
+        "officer": "Ehmer, M J",
+        "badge_color": "blue"
     }
 ]
